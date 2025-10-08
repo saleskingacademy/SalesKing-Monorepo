@@ -1,0 +1,13 @@
+meta:
+  name: SalesKing Monorepo
+  branch: worldking
+  description: Dual-entry AI + Web system
+services:
+  backend:
+    language: python
+    path: backend/
+    dockerfile: Dockerfile.backend
+  web:
+    language: typescript
+    path: web/
+    dockerfile: Dockerfile.web

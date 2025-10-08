@@ -1,0 +1,13 @@
+name: Build and Deploy
+on:
+  push:
+    branches: [worldking]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Backend
+        run: docker build -t backend -f Dockerfile.backend .
+      - name: Web
+        run: docker build -t web -f Dockerfile.web .
